@@ -1,0 +1,42 @@
+# Fontes
+
+- **[S1] Anthropic - Building effective agents** - https://www.anthropic.com/engineering/building-effective-agents
+  - Distingue workflows de agents e recomenda padrões simples e componíveis, incluindo orchestrator-workers e evaluator-optimizer.
+- **[S2] OpenAI - Harness engineering: leveraging Codex in an agent-first world** - https://openai.com/index/harness-engineering/
+  - Relato de engenharia de 2026: conhecimento do repositório como system of record, AGENTS.md como mapa, docs estruturados e harness de avaliação.
+- **[S3] OpenAI - Running Codex safely at OpenAI** - https://openai.com/index/running-codex-safely/
+  - Controles de execução, limites técnicos, políticas de rede, aprovações e telemetria para coding agents.
+- **[S4] GitHub Spec Kit - Documentation** - https://github.github.com/spec-kit/
+  - Fluxo Spec -> Plan -> Tasks -> Implement; integrações com coding agents, extensões, presets, workflows e quality gates.
+- **[S5] GitHub Spec Kit - Specification-Driven Development** - https://github.com/github/spec-kit/blob/main/spec-driven.md
+  - Metodologia SDD: especificação como artefato primário, refinamento contínuo, pesquisa e feedback bidirecional.
+- **[S6] Thoughtworks - Spec-driven development** - https://www.thoughtworks.com/en-br/insights/blog/agile-engineering-practices/spec-driven-development-unpacking-2025-new-engineering-practices
+  - Discute SDD em prática, clareza/determinismo, Given/When/Then e separação entre planejamento e implementação.
+- **[S7] AWS - Kiro Documentation** - https://aws.amazon.com/documentation-overview/kiro/
+  - Specs, steering files e agent hooks como mecanismos de contexto persistente e automação.
+- **[S8] Kotlin - Recommended Kotlin Multiplatform project structure** - https://kotlinlang.org/docs/multiplatform/multiplatform-project-recommended-structure.html
+  - Recomendações atuais para separar shared logic, shared UI e entry points, especialmente quando iOS usa UI nativa.
+- **[S9] Kotlin - Multiplatform ViewModel** - https://kotlinlang.org/docs/multiplatform/compose-viewmodel.html
+  - Mostra três níveis de compartilhamento: UI+ViewModel, ViewModel compartilhado com UI nativa, ou apenas repository/data compartilhados.
+- **[S10] Kotlin - Real-world KMP use cases** - https://kotlinlang.org/docs/multiplatform/use-cases-examples.html
+  - Casos de produção e estratégias de adoção em empresas como Forbes, McDonald's, Philips, Cash App, Doist e outras.
+- **[S11] Kotlin - Cash App case study** - https://kotlinlang.org/case-studies/cash-app/
+  - Adoção gradual de KMP, shared business/native UI, rollout controlado e experiência com integração no build iOS.
+- **[S12] Kotlin - Cross-platform mobile development** - https://kotlinlang.org/docs/multiplatform/cross-platform-mobile-development.html
+  - KMP como compartilhamento flexível entre Android e iOS, com exemplos de empresas e preservação da experiência nativa.
+- **[S13] Ktor - Client engines** - https://ktor.io/docs/client-engines.html
+  - Ktor Client multiplataforma e engines específicos por plataforma, como OkHttp/Android e Darwin.
+- **[S14] SQLDelight - Overview** - https://sqldelight.github.io/sqldelight/
+  - Banco multiplataforma com APIs Kotlin typesafe geradas a partir de SQL e suporte Android/iOS.
+- **[S15] Koin - Kotlin Multiplatform Dependency Injection** - https://staging.insert-koin.io/docs/reference/koin-mp/kmp/
+  - DI multiplataforma com suporte Android, iOS e demais targets.
+- **[S16] Kotlin - Test your multiplatform app** - https://kotlinlang.org/docs/multiplatform-run-tests.html
+  - commonTest, testes específicos de plataforma e necessidade de executar em targets reais.
+- **[S17] Kotlin - Expected and actual declarations** - https://kotlinlang.org/docs/multiplatform/multiplatform-expect-actual.html
+  - Mecanismo expect/actual e recomendação de preferir interfaces/factories quando possível.
+- **[S18] Kotlin - iOS integration methods** - https://kotlinlang.org/docs/multiplatform/multiplatform-ios-integration-overview.html
+  - Integração local/remota do framework KMP no iOS, incluindo SwiftPM, CocoaPods e XCFramework.
+- **[S19] GitHub Docs - Custom agents** - https://docs.github.com/pt/copilot/concepts/agents/cloud-agent/about-custom-agents
+  - Agentes especializados definidos por Markdown, ferramentas e servidores MCP.
+- **[S20] OpenAI - How OpenAI uses Codex** - https://openai.com/business/guides-and-resources/how-openai-uses-codex/
+  - Práticas: tarefas bem delimitadas, ambiente de desenvolvimento confiável, prompts como issues, AGENTS.md e iteração.
